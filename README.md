@@ -1,1 +1,0 @@
-# computer_sales_capstone
